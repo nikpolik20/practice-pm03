@@ -1,0 +1,8 @@
+Thumbs.db
+.DS_Store
+~$*.docx
+~$*.pptx
+*.bak
+*.tmp
+.env
+*.key
